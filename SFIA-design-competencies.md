@@ -1,13 +1,15 @@
 # Design related SFIA competencies
 
-##Core
+## Core
 
 ### [INCA: Content authoring](https://sfia-online.org/en/sfia-8/skills/content-authoring) 
 Planning, designing and creating textual information, supported where necessary by graphical content.
 
-### [ICPM: Content publishing](https://sfia-online.org/en/sfia-8/skills/content-publishing) 
+### [ICPM: Content publishing](https://sfia-online.org/en/sfia-8/skills/content-publishing)
+Managing and continually improving the processes that collect, assemble and publish content.
 
 ### [INCA: Content authoring](https://sfia-online.org/en/sfia-8/skills/content-authoring) 
+Planning, designing and creating textual information, supported where necessary by graphical content.
 
 ### [INOV: Innovation](https://sfia-online.org/en/sfia-8/skills/innovation)
 Identifying, prioritising, incubating and exploiting opportunities provided by information, communication and digital technologies.
@@ -18,7 +20,7 @@ Systematically creating new knowledge by data gathering, innovation, experimenta
 ### [SWDN: Software design](https://sfia-online.org/en/sfia-8/skills/software-design)
 Specifying and designing software to meet defined requirements by following agreed design standards and principles.
 
-### [UNAN: User experience analysis](https://sfia-online.org/en/sfia-8/skills/user-experience-analysis
+### [UNAN: User experience analysis](https://sfia-online.org/en/sfia-8/skills/user-experience-analysis)
 Understanding the context of use for systems, products and services and specifying user experience requirements and design goals.
 
 ### [HCEV: User experience design](https://sfia-online.org/en/sfia-8/skills/user-experience-design)
