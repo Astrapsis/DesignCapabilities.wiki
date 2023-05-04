@@ -1,0 +1,3 @@
+Audrey Watters, [Teaching machines](https://mitpress.mit.edu/9780262546065/teaching-machines/) - interesting for insight into Skinner and business failures. Also the non-inevitablility of edtech.
+
+Cyd Harrell, [A civic technologist's practice guide](https://cydharrell.com/book/) - Very US specific, with a little crossover. Interesting notes on product management as a missing capability, which I see here as well. 
